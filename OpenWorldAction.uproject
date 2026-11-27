@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.5",
+  "Category": "Games",
+  "Description": "An original third-person open-world action game prototype.",
+  "Modules": [
+    {
+      "Name": "OpenWorldAction",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
